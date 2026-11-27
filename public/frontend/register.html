@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | Astronet</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Inter:ital,wght@1,700&display=swap">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <script type="module" src="assets/js/pages/register.js"></script>
+</head>
+<body class="auth">
+  <main>
+    <section class="panel">
+      <p class="brand"><img src="assets/img/rocket.svg" alt="">Astronet</p>
+      <h1>Create Your Account</h1>
+      <p class="subtitle">Join Astronet and start your journey Through the universe!</p>
+      <form id="auth-form" method="post" novalidate>
+        <div class="fields">
+          <div id="alert" class="alert" role="alert" hidden></div>
+          <div class="field">
+            <label class="sr-only" for="username">Username</label>
+            <input class="input" id="username" name="username" type="text" placeholder="Username" autocomplete="username" aria-describedby="username-error" maxlength="30">
+            <p class="error" id="username-error" data-error-for="username"></p>
+          </div>
+          <div class="field">
+            <label class="sr-only" for="email">Email Address</label>
+            <input class="input" id="email" name="email" type="email" placeholder="Email Address" autocomplete="email" aria-describedby="email-error" maxlength="150">
+            <p class="error" id="email-error" data-error-for="email"></p>
+          </div>
+          <div class="field">
+            <label class="sr-only" for="password">Password</label>
+            <input class="input" id="password" name="password" type="password" placeholder="Password" autocomplete="new-password" aria-describedby="password-error" >
+            <p class="error" id="password-error" data-error-for="password"></p>
+          </div>
+          <div class="field">
+            <label class="sr-only" for="confirm_password">Confirm Password</label>
+            <input class="input" id="confirm_password" name="confirm_password" type="password" placeholder="Confirm Password" autocomplete="new-password" aria-describedby="confirm_password-error" >
+            <p class="error" id="confirm_password-error" data-error-for="confirm_password"></p>
+          </div>
+          <button class="btn" type="submit">Register</button>
+          <p class="links center">Sudah Punya Akun? <a href="login.html">Login</a></p>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

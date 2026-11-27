@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Astronet</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Inter:ital,wght@1,700&display=swap">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <script type="module" src="assets/js/pages/login.js"></script>
+</head>
+<body class="auth">
+  <main>
+    <section class="panel">
+      <p class="brand"><img src="assets/img/rocket.svg" alt="">Astronet</p>
+      <div class="hero">
+        <h1>Explore the Universe<br>With <strong>Astronet</strong></h1>
+        <p class="subtitle">Discover, Learn, And Explore the wonder of space!</p>
+      </div>
+      <form id="auth-form" method="post" novalidate>
+        <div class="fields">
+          <div id="alert" class="alert" role="alert" hidden></div>
+          <div class="field">
+            <label class="sr-only" for="identifier">Username atau email</label>
+            <input class="input" id="identifier" name="identifier" type="text" placeholder="Username" autocomplete="username" aria-describedby="identifier-error" >
+            <p class="error" id="identifier-error" data-error-for="identifier"></p>
+          </div>
+          <div class="field">
+            <label class="sr-only" for="password">Password</label>
+            <input class="input" id="password" name="password" type="password" placeholder="Password" autocomplete="current-password" aria-describedby="password-error" >
+            <p class="error" id="password-error" data-error-for="password"></p>
+          </div>
+          <button class="btn" type="submit">Masuk</button>
+          <div class="links">
+            <a href="register.html">Belum Punya Akun?</a>
+            <button type="button" id="forgot">Forgot Password?</button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

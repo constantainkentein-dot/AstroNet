@@ -1,0 +1,21 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Preserve Authorization header across Apache rewrites
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Block direct access to sensitive files and internal directories
+    RewriteRule ^(\.env|\.env\.example|\.gitignore|composer\.(json|lock))$ - [F,L,NC]
+    RewriteRule ^(config|database|docs|routes|src|storage|tests|vendor)(/.*)?$ - [F,L,NC]
+
+    # Route all requests to public/index.php
+    RewriteCond %{REQUEST_URI} !/public/
+    RewriteRule ^(.*)$ public/index.php [L,QSA]
+</IfModule>
+
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
